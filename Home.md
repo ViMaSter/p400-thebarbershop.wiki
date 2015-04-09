@@ -1,5 +1,5 @@
 # Links
-* [Google Drive](https://drive.google.com/drive/folders/0B7fovhsrYSs6fjg1WktnQ1QwSk5HUks3eGQ2N2dnQVJtRkx6SGRFcmc2anoxLWJTeTJjVE0)
+* [Google Drive](https://drive.google.com/folderview?id=0B8w40XrhHCnPflNnUXN1Uk43QUFzMzR4dFc2LUtOSGpsRzZCaTNqRGx6SXBKOW4zWUxyZGM&usp=sharing)
 * [Bugtracker] (https://github.com/ViMaSter/p400-thebarbershop/issues)
 
 # Downloads

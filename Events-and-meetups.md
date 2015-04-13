@@ -7,8 +7,6 @@
 **Confirmation due from:**
   * Andreas
   * Pedram
-  * Sarah
-  * Steven
  
 ### Passed
 * *none*

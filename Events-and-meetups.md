@@ -1,12 +1,16 @@
 ## For Milestones see the [GitHub-milestone page](https://github.com/ViMaSter/p400-thebarbershop/milestones).
 
 ### Upcoming
-* **Initial team-meeting (meeting)**  
+* **Pre-pitch SCRUM meeting (meeting)**  
 **Location:** Brauhausstraße 7, 13086 Berlin (Steven)  
-**Time:** 10:00 a.m. - ~12:30 p.m.  
-**Confirmation due from:**
-  * Andreas
+**Time:** 10:00 a.m. - tba.  
+**Members affected:**
   * Pedram
+  * Vincent
+  * Dennis
+  * Ralf _(Optional)_
  
 ### Passed
-* *none*
+* **Initial team-meeting (meeting)**  
+**Location:** Brauhausstraße 7, 13086 Berlin (Steven)  
+**Time:** 10:00 a.m. - ~12:30 p.m. 

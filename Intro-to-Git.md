@@ -7,4 +7,4 @@ Mostly that. Coders are infallible.
 The complete truth is, that ever-changing-code (as it would be, if we'd use a service like Dropbox) would never be able to compile. There's always some bug in it - or a typo here and there, because that's part of programming, the same way, working with different layers in Photoshop, is part of digital painting.  
 Changes in git or SVN are being made, reviewed and **then** uploaded. Every change has a reason and that reason is appended to the change itself. That allows for easier debugging, when a problem occurs and easier "blaming" of people. (Which is [an actual git-command](http://i.vimaster.de/2015-04-15_15-01-02.png), I'm not even kidding.)
 
-**Next steps:** [Differences from SVN to Git]() (_W.I.P._) / [Intro to git]() (_W.I.P._)
+**Next steps:** [Differences from SVN to Git]() (_W.I.P._) / [Using git]() (_W.I.P._)

@@ -8,5 +8,5 @@
 * **Roll Rotation** Mouse Y-Axis
 
 ## Hack Control:
-* ** These Hacks will only work in unreleased Builds **
-* ** Spawn next Customer ** L
+* **These Hacks will only work in unreleased Builds**
+* **Spawn next Customer** L

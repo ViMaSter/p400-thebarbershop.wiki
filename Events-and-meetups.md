@@ -3,7 +3,7 @@
 ### Upcoming
 * **Pre-pitch SCRUM meeting (meeting)**  
 **Location:** Brauhausstraße 7, 13086 Berlin (Steven)  
-**Time:** 10:00 a.m. - tba.  
+**Time:** Thursday, April, 16 2015 - 10:00 a.m. - tba.  
 **Members affected:**  
  * Pedram
  * Vincent
@@ -14,7 +14,7 @@
 
 * **Pitch (event)**  
 **Location:** Rungestrasse 20, 10179 Berlin (Games Academy)  
-**Time:** 10:00 a.m. - tba.   
+**Time:** Friday, April, 17 2015 - 10:00 a.m. - tba.   
 **Members affected:** Everyone
  
 ***

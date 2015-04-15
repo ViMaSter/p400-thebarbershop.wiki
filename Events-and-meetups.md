@@ -9,6 +9,15 @@
   * Vincent
   * Dennis
   * Ralf _(Optional)_
+
+* **Pitch (event)**  
+**Location:** Rungestrasse 20, 10179 Berlin (Games Academy)  
+**Time:** 10:00 a.m. - tba.  
+**Members affected:**
+  * Pedram
+  * Vincent
+  * Dennis
+  * Ralf _(Optional)_
  
 ### Passed
 * **Initial team-meeting (meeting)**  

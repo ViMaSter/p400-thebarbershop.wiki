@@ -5,6 +5,8 @@ So now that we know, that git and SVN require **active** contributing, how do we
 
 Because I don't want you to do [this](http://i.vimaster.de/2015-04-15_15-07-49.png), I'd recommend downloading and installing TortoiseGit ([32-bit](http://download.tortoisegit.org/tgit/1.8.14.0/TortoiseGit-1.8.14.0-32bit.msi) | [64-bit](http://download.tortoisegit.org/tgit/1.8.14.0/TortoiseGit-1.8.14.0-64bit.msi) - it'll tell you, if you downloaded the wrong version don't worry.)  
 ([Video](http://i.vimaster.de/2015-04-15_15-12-32.mp4))  
+TortoiseGit requires [Git for Windows](https://msysgit.github.io/) to be installed. Simply download and install this, **after** you've successfully installed TortoiseGit.  
+([Video](http://i.vimaster.de/2015-04-17_12-56-18.mp4))
 
 # Difference between GitHub and git
 This one's important: **GitHub** is a service, that provides storage, a wiki and an issue-tracker. **git** itself, is the tool you'll install with (i.e.) TortoiseGit and you use to sync the project. Just like GMX is not Outlook. Your mail-server is your mail-server and the GMX WebMail-interface the one using it.

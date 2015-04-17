@@ -1,3 +1,5 @@
+**Previous steps:** [Intro to Git](https://github.com/ViMaSter/p400-thebarbershop/wiki/Intro-to-git)
+
 Git and SVN serve the same purpose: Actively track the development of a software and work by using a shared remote repository.  
 When making changes, users group changes they made, comment them, upload them to a remote server and see if files conflict (for more info on that see [Using git#conflicts](https://github.com/ViMaSter/p400-thebarbershop/wiki/Using-git#conflicts)).  
 When someone wants to work on files, they check, if changes have been made first and start working. Changes from other people **don't affect the files on my machine** (other than with tools like Google Drive or Dropbox), until I **explicitly request** it (which mostly only happens when they try to upload their changes or when working on an issue together).

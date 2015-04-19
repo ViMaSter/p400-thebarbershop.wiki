@@ -4,4 +4,4 @@
 
 # Downloads
 **Windows 64bit - Development**:  
-http://vimaster.de/builds/2015_28_thebarbershop/recent.zip  
+http://vimaster.de/builds/2015_28_thebarbershop/recent.zip (Currently 404.)

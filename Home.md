@@ -3,4 +3,5 @@
 * [Bugtracker] (https://github.com/ViMaSter/p400-thebarbershop/issues)
 
 # Downloads
-_Download links to the most recent binary builds of the **release**-branch will be added here, as soon as actual development starts and the appropriate githooks are set up._
+**Windows 64bit - Development**:  
+http://vimaster.de/builds/2015_28_thebarbershop/recent.zip  

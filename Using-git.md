@@ -118,3 +118,6 @@ The process of fixing a conflict can vary heavily.
   **Notice:** [TortoiseGit might still mark the file as confliced and already provides a message, when trying to commit](http://i.vimaster.de/Hprojects2015_28_thebarbershoptmp_-_Commit_-_T_2015-04-15_17-54-29.png). Simply [http://i.vimaster.de/2015-04-15_17-49-48.png](resolve) the file, since you've fixed it by hand and use the commit-message provided. Also: Remove and don't commit the .BASE-, .LOCAL- and .REMOTE-files.  
 
 ([Video example using a Photoshop-document](http://i.vimaster.de/2015-04-15_18-21-57.mp4))
+
+### And if something else breaks...
+...you might want to take a look at [this site](http://ricardofilipe.com/projects/firstaidgit/).

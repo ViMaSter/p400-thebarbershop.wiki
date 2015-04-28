@@ -14,6 +14,7 @@
 ~~**Time:** Thursday, April, 16 2015 - 10:00 a.m. - tba.~~  
 ~~**Members affected:~~**  
  * ~~Pedram~~
+ * ~~Steven~~
  * ~~Vincent~~
  * ~~Dennis~~
  * ~~Ralf _(Optional)_~~

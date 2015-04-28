@@ -9,3 +9,6 @@ http://vimaster.de/builds/2015_28_thebarbershop/recent.zip
 **State of build:** [Running](http://i.vimaster.de/2015-04-27_14-38-57.png)  
 **Not highlighted**: Commit the last build was based on.  
 **Highlighted blue**: Commits in this build.
+
+**Issues?**  
+* **Show FPS:** Press [**~**](http://i.vimaster.de/2015-04-28_12-37-31.png) and enter *"stat fps"*.

@@ -9,9 +9,9 @@
 ***
 
 * **Git-introduction (meeting, kinda)**  
-**Location:** Skype call would be sufficient
-**Time:** Friday, 1st of May 2015 - *tba*  
-**Members affected:** Everyone
+**Location:** Skype call would be sufficient  
+**Time:** Weekend of Friday, 1st of May 2015 - *exact date and time tba*  
+**Members affected:** Everyone(?)
 
 ***
 

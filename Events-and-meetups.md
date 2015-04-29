@@ -1,19 +1,24 @@
 ## For Milestones see the [GitHub-milestone page](https://github.com/ViMaSter/p400-thebarbershop/milestones).
 
 ### Upcoming
-* **None..? : S** 
+* **Sprint Planning I+II (meeting)**  
+**Location:** R204 (Producers), Rungestrasse 20, 10179 Berlin (Games Academy)  
+**Time:** Friday, 1st of May 2015 - 10:00 a.m. - ~1:00 p.m.  
+**Members affected:** Everyone
 
 ***
 
 ### Passed
 * **Pitch (event)**  
 **Location:** Rungestrasse 20, 10179 Berlin (Games Academy)  
-**Time:** Friday, April, 17 2015 - 10:00 a.m. - tba.   
+**Time:** Friday, 17th of April 2015 - 10:00 a.m. - tba.   
 **Members affected:** Everyone
+
+***
 
 * **Pre-pitch SCRUM meeting (meeting) - CANCELED BY RALF VIA SKYPE AT [4/15/2015 8:53:19 PM]**  
 ~~**Location:** Brauhausstraße 7, 13086 Berlin (Steven)~~  
-~~**Time:** Thursday, April, 16 2015 - 10:00 a.m. - tba.~~  
+~~**Time:** Thursday, 16th of April 2015 - 10:00 a.m. - tba.~~  
 ~~**Members affected:~~**  
  * ~~Pedram~~
  * ~~Steven~~

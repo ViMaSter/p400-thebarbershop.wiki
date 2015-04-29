@@ -10,7 +10,7 @@
 
 * **External consultation 1 (consultation)**  
 **Location:** 4th floor, Rungestrasse 20, 10179 Berlin (Games Academy)  
-**Time:** Wednesday, 6st of May 2015 - 10:00 a.m. - ~1:00 p.m.  
+**Time:** Wednesday, 6st of May 2015 - 5:00 p.m. - *tba*   
 **Members affected:** (At least) **one** person for department (Art/Design/Programming/Production)
 
 ***

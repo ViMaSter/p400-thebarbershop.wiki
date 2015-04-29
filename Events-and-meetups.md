@@ -8,6 +8,13 @@
 
 ***
 
+* **Git-introduction (meeting, kinda)**  
+**Location:** Skype call would be sufficient
+**Time:** Friday, 1st of May 2015 - *tba*  
+**Members affected:** Everyone
+
+***
+
 * **External consultation 1 (consultation)**  
 **Location:** 4th floor, Rungestrasse 20, 10179 Berlin (Games Academy)  
 **Time:** Wednesday, 6st of May 2015 - 5:00 p.m. - *tba*   

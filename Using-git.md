@@ -109,7 +109,7 @@ The process of fixing a conflict can vary heavily.
 ### Sometimes you want to look at the changes.  
  * 1a: Try right-clicking the file and click "**Edit conflicts**".  
  * 2a: If it's a simple textfile, you can see both versions and a merged verion at the bottom. Check both files at the top, merge the changes and add them to the file at the bottom. After that hit **save** at the top left and **mark as resolved**.  
- * 2b: If *TortoiseGitMerge* closes immediately, telling you, it can't read this file, you should now have three versions of the file next to it. ([http://i.vimaster.de/2015-04-15_17-36-17.png](Example using .PSDs))  
+ * 2b: If *TortoiseGitMerge* closes immediately, telling you, it can't read this file, you should now have three versions of the file next to it. ([Example using .PSDs](http://i.vimaster.de/2015-04-15_17-36-17.png))  
     * **BASE** is the basis both versions originate from. (Version 10 in our example)  
     * **LOCAL** are your changes you've made to the file. (Version 11y in our example)  
     * **REMOTE** are the changes made by the other user whil you were still editing the file. (Version 11o in our example)  

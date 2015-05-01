@@ -115,7 +115,7 @@ The process of fixing a conflict can vary heavily.
     * **REMOTE** are the changes made by the other user while you were still editing the file. (Version 11o in our example)  
  * 3b: Now start working with these files. Open them in the software used when creating them (Microsoft Office Word, Adobe Photoshop, Autodesk 3ds Max), compare them, and change them, until you've successfully merged both files. Save it as the original file (**Untitled-1.psd** in our example).  
  * 4b: Commit and push the merged files.  
-  **Notice:** [TortoiseGit might still mark the file as confliced and already provides a message, when trying to commit](http://i.vimaster.de/Hprojects2015_28_thebarbershoptmp_-_Commit_-_T_2015-04-15_17-54-29.png). Simply [http://i.vimaster.de/2015-04-15_17-49-48.png](resolve) the file, since you've fixed it by hand and use the commit-message provided. Also: Remove and don't commit the .BASE-, .LOCAL- and .REMOTE-files.  
+  **Notice:** [TortoiseGit might still mark the file as confliced and already provides a message, when trying to commit](http://i.vimaster.de/Hprojects2015_28_thebarbershoptmp_-_Commit_-_T_2015-04-15_17-54-29.png). Simply [resolve](http://i.vimaster.de/2015-04-15_17-49-48.png) the file, since you've fixed it by hand and use the commit-message provided. Also: Remove and don't commit the .BASE-, .LOCAL- and .REMOTE-files.  
 
 ([Video example using a Photoshop-document](http://i.vimaster.de/2015-04-15_18-21-57.mp4))
 

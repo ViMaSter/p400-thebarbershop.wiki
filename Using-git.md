@@ -112,7 +112,7 @@ The process of fixing a conflict can vary heavily.
  * 2b: If *TortoiseGitMerge* closes immediately, telling you, it can't read this file, you should now have three versions of the file next to it. ([Example using .PSDs](http://i.vimaster.de/2015-04-15_17-36-17.png))  
     * **BASE** is the basis both versions originate from. (Version 10 in our example)  
     * **LOCAL** are your changes you've made to the file. (Version 11y in our example)  
-    * **REMOTE** are the changes made by the other user whil you were still editing the file. (Version 11o in our example)  
+    * **REMOTE** are the changes made by the other user while you were still editing the file. (Version 11o in our example)  
  * 3b: Now start working with these files. Open them in the software used when creating them (Microsoft Office Word, Adobe Photoshop, Autodesk 3ds Max), compare them, and change them, until you've successfully merged both files. Save it as the original file (**Untitled-1.psd** in our example).  
  * 4b: Commit and push the merged files.  
   **Notice:** [TortoiseGit might still mark the file as confliced and already provides a message, when trying to commit](http://i.vimaster.de/Hprojects2015_28_thebarbershoptmp_-_Commit_-_T_2015-04-15_17-54-29.png). Simply [http://i.vimaster.de/2015-04-15_17-49-48.png](resolve) the file, since you've fixed it by hand and use the commit-message provided. Also: Remove and don't commit the .BASE-, .LOCAL- and .REMOTE-files.  

@@ -6,7 +6,7 @@
 **Windows 64bit - Development**:  
 http://vimaster.de/builds/2015_28_thebarbershop/recent.zip
 
-**State of build:** [To be tested](http://i.vimaster.de/2015-05-15_17-34-28.png)  
+**State of build:** [To be tested](http://i.vimaster.de/2015-05-15_19-29-47.png)  
 **Not highlighted**: Commit the last build was based on.  
 **Highlighted blue**: Commits in this build.
 

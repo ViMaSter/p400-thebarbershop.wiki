@@ -6,7 +6,7 @@
 **Windows 64bit - Development**:  
 http://vimaster.de/builds/2015_28_thebarbershop/recent.zip
 
-**State of build:** [Bugged](http://i.vimaster.de/2015-05-22_03-28-43.png) (see Issue [#37](https://github.com/ViMaSter/p400-thebarbershop/issues/37))  
+**State of build:** [Requires testing](http://i.vimaster.de/2015-05-22_03-28-43.png)  
 **Not highlighted**: Commit the last build was based on.  
 **Highlighted blue**: Commits in this build.
 

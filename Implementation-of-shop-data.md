@@ -10,7 +10,7 @@ Row explanation:
 | --------------- | ----------------- | -------- | -------- | ------- | ----- |
 | For internal purposes only - keep it the same as Equipment ID for easier management.  | Unique identifier - does **not** modify the order in which the items are displayed (see 2.b. for more info about that)  | The type represents the tab, under which this item is listed in the store  | The name of this item  | An (already imported) file, that represents this item visually - leaving it blank, will make it fall back to [this image](http://i.vimaster.de/2015-07-22_21-07-52.png)  | The money required to buy this item |
   
-### P.F.A.Q.
+# P.F.A.Q.
 ("Possibly Frequently Asked Questions". Yeah, I just made that up...)
 
 **My changes are not visible!**  

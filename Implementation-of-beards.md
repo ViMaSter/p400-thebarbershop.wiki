@@ -12,3 +12,5 @@
 
 
 # [Modifying the beard pool](http://i.vimaster.de/2015-07-22_22-29-34.mp4)
+# [Modifying the beard tutorial order](http://i.vimaster.de/2015-08-13_14-41-36.mp4)
+Beards will be played from top to bottom. The player is stuck at the last one, until he discovers the usage of the mouse-wheel.

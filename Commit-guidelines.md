@@ -5,7 +5,7 @@ More, but smaller commits are to be preferred over one big chunk of changes at a
 
 If the changes are separatable (changed content of the GDD and tweeked a certain mechanic), divide these in as many commits as possible, but as few as necessary.
 
-If more things we're changed, but affect one and the same file (say, changes in a line of code affect multiple mechanics), seperate each changes by adding a new line to the commit. This should be avoided when possible.
+If more things we're changed, but affect one and the same file (say, changes in a line of code affect multiple mechanics), seperate each change by adding a new line to the commit. This should be avoided when possible.
 
 # Layout of commit messages
 Commit messages should start with either a **+**, **-** or **~** and follow with a **verb** and a small description of the change made.  
